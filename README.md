@@ -16,7 +16,7 @@ Nous vous invitons à participer à notre collecte de données en nous envoyant 
 
 Votre participation à cette étude est divisée en trois parties. Tout d’abord, vous répondrez à quelques questions vous concernant (âge, lieu d’origine et langues parlées, par exemple). Vous devrez ensuite lire un court passage en français (pas plus de deux minutes!). Puis vous terminerez en enregistrant un court message d’environ une ou deux minutes où vous nous dites ce que représente la langue française pour vous, dans votre quotidien.
 
-Voici le lien pour participer à cette étude: [https://atlas-sonore.fhis.ubc.ca/participez](https://frenchdrawl.linguistics.ubc.ca/welcome/fr)
+Voici le lien pour participer à cette étude: [https://atlas-sonore.fhis.ubc.ca/participez](https://ubc.ca1.qualtrics.com/jfe/form/SV_8uMtJ8XzBPWsghE)
 
 N’hésitez pas à nous écrire si vous avez des questions. Vous pouvez nous contacter à l’adresse courriel suivante : me.bouchard\@ubc.ca
 
